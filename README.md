@@ -15,3 +15,4 @@ Python, pandas, NumPy, scikit-learn, matplotlib, seaborn, NLTK, Jupyter, Git and
 ## Projects
 
 - [SMS spam classification](https://github.com/fady-hosny/sms-spam-classification) - decides whether an SMS message is spam or ham, using TF-IDF features and a Multinomial Naive Bayes model.
+- [Diabetes risk classification](https://github.com/fady-hosny/diabetes-risk-classification) - predicts diabetes risk from routine clinical measurements on a cohort of 1,000 simulated records, comparing logistic regression and a random forest.
