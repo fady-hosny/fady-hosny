@@ -14,4 +14,4 @@ Python, pandas, NumPy, scikit-learn, matplotlib, seaborn, NLTK, Jupyter, Git and
 
 ## Projects
 
-- [SMS spam classification](https://github.com/hosnyfady44-hub/sms-spam-classification) - decides whether an SMS message is spam or ham, using TF-IDF features and a Multinomial Naive Bayes model.
+- [SMS spam classification](https://github.com/fady-hosny/sms-spam-classification) - decides whether an SMS message is spam or ham, using TF-IDF features and a Multinomial Naive Bayes model.
