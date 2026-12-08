@@ -1,8 +1,8 @@
 # Fady Hosny
 
-Computer Science student at the Egyptian E-Learning University (EELU) in Cairo.
+AI engineering and data science, with Computer Science coursework at the Egyptian E-Learning University (EELU) in Cairo.
 
-I am learning data science and machine learning with Python, and I am currently in MCIT's DEPI AI and Data Science track.
+I work in Python across natural language processing, machine learning and data pipelines, and I am currently in MCIT's DEPI AI and Data Science track.
 
 - LinkedIn: [linkedin.com/in/fady-hosny](https://linkedin.com/in/fady-hosny)
 - Portfolio: [fady-hosny-vercel-app.vercel.app](https://fady-hosny-vercel-app.vercel.app)
